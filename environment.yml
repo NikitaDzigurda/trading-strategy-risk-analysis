@@ -13,6 +13,6 @@ dependencies:
   - seaborn
   - scikit-learn
   - catboost
+  - pytorch
   - ipywidgets
-  - tqdm
   - requests
